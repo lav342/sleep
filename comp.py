@@ -12,8 +12,8 @@ USE_HARDWARE = False
 # TWILIO CONFIG
 # ===============================
 
-ACCOUNT_SID = "AC2f2e8c0551923e3b881b896956d59a07"
-AUTH_TOKEN = "a149aaae11469282626abfa2cf56e7bb"
+ACCOUNT_SID = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+AUTH_TOKEN = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 TWILIO_NUMBER = "+12296007446"
 PHONE_NUMBER = "+919380802034"
 
